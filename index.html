@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roe v. Wade vs Dobbs v. Jackson</title>
+
+<style>
+
+body{
+font-family: 'Segoe UI', Arial, sans-serif;
+margin:0;
+background:#eef2f7;
+line-height:1.6;
+scroll-behavior:smooth;
+}
+
+header{
+background:linear-gradient(135deg,#1f4e79,#0a2c47);
+color:white;
+padding:40px;
+text-align:center;
+}
+
+header h1{
+margin:0;
+font-size:2.5em;
+}
+
+nav{
+background:#111;
+display:flex;
+justify-content:center;
+gap:25px;
+padding:15px;
+position:sticky;
+top:0;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+transition:.3s;
+}
+
+nav a:hover{
+color:#4da3ff;
+}
+
+section{
+padding:40px;
+max-width:1000px;
+margin:auto;
+margin-top:30px;
+background:white;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+h2{
+color:#1f4e79;
+margin-top:0;
+}
+
+.hero-img{
+width:100%;
+border-radius:10px;
+margin-top:15px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:20px;
+}
+
+.card{
+background:#f7f9fc;
+padding:20px;
+border-radius:8px;
+transition:.3s;
+}
+
+.card:hover{
+transform:scale(1.03);
+box-shadow:0 4px 12px rgba(0,0,0,.15);
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+
+table, th, td{
+border:1px solid #ccc;
+}
+
+th{
+background:#1f4e79;
+color:white;
+}
+
+th, td{
+padding:12px;
+}
+
+.timeline{
+border-left:4px solid #1f4e79;
+padding-left:20px;
+}
+
+.timeline div{
+margin-bottom:20px;
+}
+
+button{
+background:#1f4e79;
+color:white;
+border:none;
+padding:10px 15px;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#0a2c47;
+}
+
+.hidden{
+display:none;
+}
+
+footer{
+background:#1f4e79;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+@media(max-width:800px){
+.grid{
+grid-template-columns:1fr;
+}
+}
+
+</style>
+
+<script>
+
+function toggleFacts(){
+let x = document.getElementById("extraFacts");
+
+if(x.classList.contains("hidden")){
+x.classList.remove("hidden");
+}else{
+x.classList.add("hidden");
+}
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<header>
+<h1>Roe v. Wade vs Dobbs v. Jackson</h1>
+<p>Understanding Two Major Supreme Court Decisions</p>
+</header>
+
+<nav>
+<a href="#intro">Introduction</a>
+<a href="#roe">Roe v. Wade</a>
+<a href="#dobbs">Dobbs v. Jackson</a>
+<a href="#compare">Comparison</a>
+<a href="#timeline">Timeline</a>
+</nav>
+
+<section id="intro">
+
+<h2>The U.S. Supreme Court</h2>
+
+<img class="hero-img" src="https://upload.wikimedia.org/wikipedia/commons/4/4d/US_Supreme_Court_Building.jpg">
+
+<p>
+The <strong>United States Supreme Court</strong> is the highest court in the country. Its decisions shape constitutional rights and national law.
+Two of the most important cases about abortion rights are <strong>Roe v. Wade (1973)</strong> and <strong>Dobbs v. Jackson Women's Health Organization (2022)</strong>.
+</p>
+
+</section>
+
+<section id="roe">
+
+<h2>Roe v. Wade (1973)</h2>
+
+<div class="grid">
+
+<div class="card">
+
+<img class="hero-img" src="https://upload.wikimedia.org/wikipedia/commons/3/35/Harry_Blackmun.jpg">
+
+<p>
+In 1973, the Supreme Court ruled that the Constitution protects a woman's right to choose an abortion under the right to privacy in the 14th Amendment.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Key Points</h3>
+
+<ul>
+<li>Decided in 1973</li>
+<li>Legalized abortion nationwide</li>
+<li>Created a trimester framework</li>
+<li>Limited state restrictions early in pregnancy</li>
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="dobbs">
+
+<h2>Dobbs v. Jackson Women's Health Organization (2022)</h2>
+
+<div class="grid">
+
+<div class="card">
+
+<img class="hero-img" src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Supreme_Court_2022.jpg">
+
+<p>
+In 2022, the Supreme Court ruled that the Constitution does not guarantee a right to abortion and overturned Roe v. Wade.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Key Points</h3>
+
+<ul>
+<li>Overturned Roe v. Wade</li>
+<li>Upheld Mississippi's 15-week abortion ban</li>
+<li>Returned power to states</li>
+<li>Led to major changes in state abortion laws</li>
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="compare">
+
+<h2>Comparison</h2>
+
+<table>
+
+<tr>
+<th>Category</th>
+<th>Roe v. Wade</th>
+<th>Dobbs v. Jackson</th>
+</tr>
+
+<tr>
+<td>Main Decision</td>
+<td>Abortion protected by Constitution</td>
+<td>No constitutional protection</td>
+</tr>
+
+<tr>
+<td>Who Sets Laws</td>
+<td>Federal constitutional protection</td>
+<td>Individual states</td>
+</tr>
+
+<tr>
+<td>Impact</td>
+<td>Nationwide legalization</td>
+<td>Returned authority to states</td>
+</tr>
+
+</table>
+
+</section>
+
+<section id="timeline">
+
+<h2>Historical Timeline</h2>
+
+<div class="timeline">
+
+<div>
+<strong>1973</strong> — Roe v. Wade decided
+</div>
+
+<div>
+<strong>1992</strong> — Planned Parenthood v. Casey modifies Roe standard
+</div>
+
+<div>
+<strong>2022</strong> — Dobbs v. Jackson overturns Roe
+</div>
+
+</div>
+
+<br>
+
+<button onclick="toggleFacts()">Show Extra Facts</button>
+
+<div id="extraFacts" class="hidden">
+
+<ul>
+<li>Roe v. Wade remained law for nearly 50 years.</li>
+<li>Dobbs was one of the most significant Supreme Court reversals of precedent.</li>
+<li>The ruling changed abortion laws differently in each state.</li>
+</ul>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>Educational Website Project | Government & Civics</p>
+
+</footer>
+
+</body>
+</html>
